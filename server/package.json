@@ -1,0 +1,13 @@
+{
+  "name": "websocket-chat-server",
+  "version": "1.0.0",
+  "description": "Simple Node.js WebSocket Server",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
